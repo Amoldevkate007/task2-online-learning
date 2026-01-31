@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Learning Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>📚 LearnHub</h1>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <section class="login" id="loginBox">
+    <h2>Student Login</h2>
+    <input type="text" id="username" placeholder="Enter your name">
+    <button onclick="login()">Login</button>
+  </section>
+
+  <section class="content hidden" id="contentBox">
+    <h2>🎥 Video Lesson</h2>
+    <video controls width="500" onended="markVideoComplete()">
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+    </video>
+
+    <h2>📝 Quiz</h2>
+    <div class="quiz">
+      <p>Q1. JavaScript is?</p>
+      <button onclick="checkAnswer(true)">Programming Language</button>
+      <button onclick="checkAnswer(false)">Database</button>
+    </div>
+
+    <h2>📊 Progress</h2>
+    <p id="progressText">Progress: 0%</p>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>
